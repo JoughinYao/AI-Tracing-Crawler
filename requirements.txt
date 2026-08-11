@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+pydantic-settings
+python-dotenv
+DrissionPage
+trafilatura
+lxml
+openai
