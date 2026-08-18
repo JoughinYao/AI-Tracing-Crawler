@@ -18,7 +18,7 @@ class Settings(BaseSettings):
     github_hermes_repo: str = "NousResearch/hermes-agent"
     github_opencode_repo: str = "anomalyco/opencode"
 
-    crawler_port: int = 8001
+    crawler_port: int = 8101
     crawler_timeout_ms: int = 60_000
     crawler_render_wait_ms: int = 3_000
     crawler_max_items: int = 1

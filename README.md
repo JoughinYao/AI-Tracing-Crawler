@@ -1,6 +1,6 @@
 # AI Tracing Crawler Backend
 
-独立爬虫后端服务，默认监听 `8001`。系统后端通过 HTTP 调用：
+独立爬虫后端服务，默认监听 `8101`。系统后端通过 HTTP 调用：
 
 ```http
 POST /internal/crawl
@@ -59,7 +59,7 @@ GITHUB_TOKEN=github_pat_xxx
 ## 启动
 
 ```powershell
-.\.venv\Scripts\python -m uvicorn app.main:app --host 0.0.0.0 --port 8001 --log-level info
+.\.venv\Scripts\python -m uvicorn app.main:app --host 0.0.0.0 --port 8101 --log-level info
 ```
 
 开发时推荐使用自动重启模式，修改 `app` 目录下代码后会自动重启后端：
@@ -71,7 +71,7 @@ GITHUB_TOKEN=github_pat_xxx
 等价手动命令：
 
 ```powershell
-.\venv\Scripts\python -m uvicorn app.main:app --host 0.0.0.0 --port 8001 --log-level info --reload --reload-dir app
+.\venv\Scripts\python -m uvicorn app.main:app --host 0.0.0.0 --port 8101 --log-level info --reload --reload-dir app
 ```
 
 ## 调试
@@ -79,7 +79,7 @@ GITHUB_TOKEN=github_pat_xxx
 Swagger:
 
 ```text
-http://localhost:8001/docs
+http://localhost:8101/docs
 ```
 
 请求体示例：
@@ -212,7 +212,7 @@ Content-Type: application/json
 同步成功后测试：
 
 ```powershell
-Invoke-RestMethod -Method Post -Uri http://127.0.0.1:8001/internal/crawl -ContentType 'application/json; charset=utf-8' -Body '{"source_name":"machine_heart","max_items":10}'
+Invoke-RestMethod -Method Post -Uri http://127.0.0.1:8101/internal/crawl -ContentType 'application/json; charset=utf-8' -Body '{"source_name":"machine_heart","max_items":10}'
 ```
 
 ### 删除动态三方源

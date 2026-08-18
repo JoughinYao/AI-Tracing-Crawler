@@ -1,6 +1,6 @@
 param(
     [string]$HostAddress = "0.0.0.0",
-    [int]$Port = 8001
+    [int]$Port = 8101
 )
 
 $ErrorActionPreference = "Stop"
