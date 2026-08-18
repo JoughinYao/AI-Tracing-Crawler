@@ -6,3 +6,5 @@ __pycache__/
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
+data/third_party_sources.json
+data/github_repository_sources.json
